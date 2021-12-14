@@ -4,7 +4,7 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
-		<title>reveal.js</title>
+		<title>KMJ20304-columns</title>
 
 		<link rel="stylesheet" href="dist/reset.css">
 		<link rel="stylesheet" href="dist/reveal.css">
@@ -28,16 +28,445 @@
 			
 			<section data-markdown data-separator="---" data-separator-vertical="===" data-separator-notes="^Note:">
   			<textarea data-template>
+  			
+  			
 
-				
+<!-- .slide: data-auto-animate -->  
+## Columns
 
-<!-- .slide: data-auto-animate -->
-## Thank you! 
-<!-- .slide: data-background="pics/wallpaper.jpg" data-background-size="cover" data-background-position="middle" data-background-transition="slide"} -->
-# ![pencil.png](pics/pencil.png)<!-- .element height="10%" width="10%" -->				
-				
-Note: Speaker notes				
+Note: Hi guys! Today we are going to talk about columns. 
 ---
+<!-- .slide: data-auto-animate -->  
+## Columns
+# ![columns picture](pics/columns.jpg)<!-- .element height="70%" width="50%" -->
+
+Note: These columns are usually found in buildings or structures where they subjected to axial compressive loads.
+---
+<!-- .slide: data-auto-animate -->  
+## Failure of
+## Columns 
+
+Note: Well to be more accurate,
+
+---
+<!-- .slide: data-auto-animate -->  
+## Failure of
+## Columns 
+# ![collapse](pics/building-collapse-gif-2.gif)<!-- .element height="70%" width="50%" -->
+
+Note: we are only going to be interested in how these columns fail.
+---
+<!-- .slide: data-auto-animate -->  
+## Failure of
+## Columns 
+- Buckling
+- Compression
+- Shear
+Note: There are three main ways for a column to fail.
+===
+<!-- .slide: data-auto-animate -->  
+- Buckling
+# ![buckling](pics/buckling.gif)<!-- .element height="70%" width="50%" -->
+- Compression
+- Shear
+Note: Through buckling, where the whole column gets bent.
+===
+<!-- .slide: data-auto-animate -->  
+- Buckling
+- Compression
+# ![compressive](pics/compressive.gif)<!-- .element height="70%" width="50%" -->
+- Shear
+Note: Through compressive failure.
+===
+<!-- .slide: data-auto-animate -->  
+- Shear
+# ![shear](pics/shear.gif)<!-- .element height="70%" width="50%" -->
+Note: And through shearing
+===
+<!-- .slide: data-auto-animate -->  
+- Buckling
+- Compression
+- Shear
+Note: Out of these three, we are going to focus on buckling because compression and shearing failure can be predicted by comparing against the compressive strength or the shear strength of a material
+---
+<!-- .slide: data-auto-animate -->  
+- Buckling
+
+# ![eulerpcrit](pics/eulerpcrit.png)<!-- .element height="70%" width="50%" -->
+Note: For buckling, we want to calculate the maximum load, P critical, that the column can withstand before it starts to buckle or bend.
+---
+<!-- .slide: data-auto-animate -->  
+- Buckling
+- Euler Formula
+- Other Formulas
+Note: The Euler formula is one of the ways for us to do so.  There are other formulas, but we won't cover it here.
+===
+<!-- .slide: data-auto-animate -->  
+- Euler Formula
+
+# ![Leonhard_Euler.jpg](pics/Leonhard_Euler.jpg)<!-- .element height="70%" width="50%" -->
+
+Note: Euler is a Swiss mathematician who derived this formula in 1757.
+===
+<!-- .slide: data-auto-animate -->  
+- Euler Formula
+
+# ![proportional.gif](pics/proportional.gif)<!-- .element height="70%" width="50%" -->
+
+Note: The Euler formula is only applicable within the proportional limit or the elastic limit.
+===
+<!-- .slide: data-auto-animate -->  
+- Euler Formula
+
+1. the material and column is homogeneous
+2. only axial loading
+3. the length is large compared to the cross section
+
+Note: It makes use of some simple assumptions. 1 the material is homogeneous with no sudden changes in the cross section. 2 only axial loading, no distributed loads and all that stuff and 3 the length is very large compared to the cross section. We'll go through the details now.
+---
+<!-- .slide: data-auto-animate -->  
+- Euler Formula
+
+$P_{crit}=\frac{\pi^2EI}{(KL)^2}$
+
+
+Note: This formula is given as a critical load, P. 
+===
+<!-- .slide: data-auto-animate -->  
+- Euler Formula
+
+$P_{crit}=\frac{\pi^2EI}{(KL)^2}$
+
+E - the Young's Modulus
+
+Note: And it is a function of the Young's modulus, E, 
+===
+<!-- .slide: data-auto-animate -->  
+- Euler Formula
+
+$P_{crit}=\frac{\pi^2EI}{(KL)^2}$
+
+I - the moment of inertia
+
+Note: the moment of inertia, I, 
+===
+<!-- .slide: data-auto-animate -->  
+- Euler Formula
+
+$P_{crit}=\frac{\pi^2EI}{(KL)^2}$
+
+L - the column length
+
+Note: the length of the column, L. 
+===
+<!-- .slide: data-auto-animate -->  
+- Euler Formula
+
+$P_{crit}=\frac{\pi^2EI}{(KL)^2}$
+
+K - effective length factor
+
+Note: And a column effective length, K.
+===
+<!-- .slide: data-auto-animate -->  
+K - effective length factor
+
+# ![eulerk](pics/eulerk.png)<!-- .element height="85%" width="75%" -->
+
+Note: This factor K, depends on how we fix the end of the column. For example, if both ends are pinned, k is 1. If both ends are fixed, k is 0.5.
+
+---
+<!-- .slide: data-auto-animate -->  
+- Euler Formula
+
+$P_{crit}=\frac{\pi^2EI}{(KL)^2}$
+
+K - effective length factor
+
+Note: So if both ends are fixed P critical will increase. But if we pin those ends and allow it to flex, P critical decreases. This may look complicated, but it will be much clearer once we do a simple example.
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig1.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+- Euler Formula
+
+Simple example
+
+A 1.5 m long column is supported by pins at it's ends.
+What critical load can it support?
+
+Note: In this simple example, a 1.5 m long column is supported by pins at it's ends. We need to figure out what is the critical load that this column can support.
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig1.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+Simple example
+
+Young's Modulus 
+
+$E=13 GPa$
+
+The proportional limit
+
+$\sigma_{p}=28 MPa$
+
+Note: We are given the Young's modulus is 13 GPa, and the proportional limit is 28 MPa.
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig2.png" data-background-size="auto" data-background-position="right" -->
+Simple example
+
+The cross section is a rectangle.
+
+The width is 50 mm.
+
+The height is 100 mm.
+
+Note: The cross section is a rectangle. The width is 50 mm. The height is 100 mm.
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig2.png" data-background-size="auto" data-background-position="right" -->
+Simple example (solution)
+
+Calculate the moment of inertia
+
+The width is 50 mm.
+
+The height is 100 mm.
+
+Note: We first need to calculate the moment of inertia. 
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig3.png" data-background-size="auto" data-background-position="right" -->
+Simple example (solution)
+
+Calculate the moment of inertia
+
+$I_x=\frac{bh^3}{12}=\frac{0.05\times0.1^3}{12}$
+
+$I_x=4.167\times10^{-6}\ m^4$
+
+Note: First we use the x-x line as the neutral axis, the base is 50 mm and the height is 100 mm. 
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig4.png" data-background-size="auto" data-background-position="right" -->
+Simple example (solution)
+
+Calculate the moment of inertia
+
+$I_y=\frac{bh^3}{12}=\frac{0.1\times0.05^3}{12}$
+
+$I_y=1.042\times10^{-6}\ m^4$
+
+Note: When we use the y-y line as the neutral axis, the base is now 100 mm while the height is 50 mm. 
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig4.png" data-background-size="auto" data-background-position="right" -->
+Simple example (solution)
+
+Calculate the moment of inertia
+
+$I_x=4.167\times10^{-6}\ m^4$
+
+$I_y=1.042\times10^{-6}\ m^4$
+
+$I_y < I_x \Rightarrow I=I_y$
+
+Note: When we compare the two, we find that Iy is less than Ix which means that this column will bend using the y-y line as the axis.
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig4.png" data-background-size="auto" data-background-position="right" -->
+Simple example (solution)
+
+Estimate the radius of gyration
+
+$I=Ar^2 \Rightarrow r=\sqrt{\left(\frac{I}{A}\right)}$
+
+$r=\sqrt{\left(\frac{1.042\times10^{-6}}{0.05\times0.10}\right)}=0.0144\ m$
+
+Note: We know that I equals Ar2. When we key in the values from the previous calculation, we get a radius of gyration of approximately .014 m
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig1.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+Simple example (solution)
+
+Check the slenderness ratio.
+
+$\frac{kL}{r}=\frac{1\times1.5}{0.0144}=104$
+
+Note: Now we check the slenderness ratio to see if the Euler formula applies. We use k=1 because both ends are pinned. This gives us a value of 104.
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig1.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+Simple example (solution)
+
+Check the slenderness ratio.
+
+$\left(\frac{kL}{r}\right)_{min}=\sqrt{\frac{\pi^2E}{\sigma_p}}$
+
+$\left(\frac{kL}{r}\right)_{min}=\sqrt{\frac{13\times10^{3}\pi^2}{28}}=68$
+
+Note: The minimum required value for the slenderness ratio is 68
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig1.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+Simple example (solution)
+
+Check the slenderness ratio.
+
+$\frac{kL}{r}=\frac{1\times1.5}{0.0144}=104$
+
+$\left(\frac{kL}{r}\right)_{min}=\sqrt{\frac{13\times10^{3}\pi^2}{28}}=68$
+
+$\frac{kL}{r}>\left(\frac{kL}{r}\right)_{min}$
+
+$\Rightarrow$ The Euler formula is valid.
+
+Note: Comparing these two values, the slenderness ratio is higher than the min required value, therefore the Euler formula is valid.
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig1.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+Simple example (solution)
+
+$\Rightarrow$ The Euler formula is valid.
+
+$\sigma_{crit}=\frac{\pi^2E}{\left(\frac{kL}{r}\right)^2}$
+
+Note: Now we can safely calculate the critical stress using this formula here. 
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig1.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+Simple example (solution)
+
+$\sigma_{crit}=\frac{\pi^2E}{\left(\frac{kL}{r}\right)^2}$
+
+$\sigma_{crit}=\frac{\pi^2\left(13\times10^9\right)}{\left(104\right)^2}$
+
+Note: We replace the variables with the info we were given earlier. 
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig1.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+Simple example (solution)
+
+$\sigma_{crit}=\frac{\pi^2\left(13\times10^9\right)}{\left(104\right)^2}$
+
+$\sigma_{crit}=11.9\ MPa$
+
+Note: And we obtain a critical stress of 11.9 MPa. 
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig1.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+Simple example (solution)
+
+$\sigma_{crit}=11.9\ MPa$
+
+$\sigma_{crit}<\sigma_p=28\ MPa$
+
+Note: Just to confirm, this value is lower than the proportional limit. 
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig1.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+Simple example (solution)
+
+$\sigma_{crit}=11.9\ MPa$
+
+$P_{crit}=\sigma_{crit}A=11.9(50)(100)$
+
+Note: And to get the critical force, we just multiply the critical stress with the area.
+
+---
+<!-- .slide: data-auto-animate -->
+<!-- .slide: data-background="pics/fig1.png" data-background-size="auto" data-background-position="right" data-background-transition="slide"} -->
+Simple example (solution)
+
+$\sigma_{crit}=11.9\ MPa$
+
+$P_{crit}=59.5\ kN$
+
+Note: Which gives us 59.5 kN.
+
+---
+<!-- .slide: data-auto-animate -->
+## Summary
+
+Note: So to summarize
+---
+<!-- .slide: data-auto-animate -->
+## Summary
+
+1. Get $I_{min}$
+
+Note: 1st we get the minimum moment of inertia. This is important so that we know which way it bends.
+---
+<!-- .slide: data-auto-animate -->
+## Summary
+
+1. Get $I_{min}$
+2. Get the radius of gyration
+
+$$r=\sqrt{\frac{I_{min}}{A}}$$
+Note: For the second step we can estimate the radius of gyration.
+---
+<!-- .slide: data-auto-animate -->
+## Summary
+
+1. Get $I_{min}$
+2. Get the radius of gyration
+3. Calculate the slenderness ratio
+
+$$\frac{kL}{r}>\sqrt{\frac{\pi^2E}{\sigma_p}}$$
+Note: Using this radius of gyration, make sure that the Euler equation is valid.
+---
+<!-- .slide: data-auto-animate -->
+## Summary
+
+1. Get $I_{min}$
+2. Get the radius of gyration
+3. Calculate the slenderness ratio
+4. Calculate the critical stress
+$$\sigma_{crit}=\frac{\pi^2E}{\left(\frac{kL}{r}\right)^2}$$
+Note: Finally we can calculate the critical stresses that the column can withstand.
+---
+<!-- .slide: data-auto-animate -->
+## Summary
+
+1. Get $I_{min}$
+2. Get the radius of gyration
+3. Calculate the slenderness ratio
+4. Calculate the critical stress
+
+Note: We have a simple exercise this week for you to practice. You should have no problems if  you follow these few simple steps. 
+---
+<!-- .slide: data-auto-animate -->  
+## Bonus?
+What happens if the Euler criteria is not valid?
+Note: So what happens if the Euler criteria is not valid?
+---
+<!-- .slide: data-auto-animate -->  
+## Bonus?
+What happens if the Euler criteria is not valid?
+
+source: https://en.wikipedia.org/wiki/Euler%27s_critical_load
+
+# ![shear](pics/eulercrit.png)<!-- .element height="50%" width="50%" -->
+
+Note: Sometimes, if your column is wide enough, it will not bend or buckle. In this case, we will just compare against the ultimate failure stress.
+---
+# Thank you!
+
+Note: That's all we have for this week. So go through this exercise and let me know by Sunday if you have any problems, we can discuss them on Tuesday morning. Thank you!
+
 
 
 
